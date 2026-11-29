@@ -20,7 +20,11 @@
       "claude-opus-5 按次计费",
       "WorkBuddy",
       "WorkBuddy 邀请码",
-      "AI Agent 免费积分"
+      "AI Agent 免费积分",
+      "Croli",
+      "Croli 邀请码",
+      "Croli 积分",
+      "多智能体客户端"
     ],
     "repoUrl": "https://github.com/ttys0102/ai-coding-free-sites",
     "pagesUrl": "https://ttys0102.github.io/ai-coding-free-sites/"
@@ -327,6 +331,79 @@
         "各类积分都有有效期，过期作废，领完规划着用、别囤",
         "WorkBuddy 不对外开放 API，不能当中转站接 Claude Code / Codex / Cursor；要 API 额度请用本页其它站点，两者互补",
         "请勿相信「刷分 / 破解 / 无限积分」，基本是骗局且容易封号"
+      ],
+      "community": []
+    },
+    {
+      "id": "croli",
+      "name": "Croli",
+      "panel": "relay",
+      "subtitle": "多智能体桌面客户端 · 注册 100 分 + 装客户端 2500 分，签到 500 分/天，Claude Code 里能切 Opus 5 / Sonnet 5",
+      "recommended": false,
+      "credits": {
+        "signup": 2600,
+        "invite": null,
+        "dailyCheckin": 500,
+        "approx": false,
+        "unit": "point"
+      },
+      "signupUrl": "https://www.croli.net/?code=39HDQGRCUM",
+      "homeUrl": "https://www.croli.net",
+      "docsUrl": "https://croli.net/cn/docs/",
+      "statusApi": "https://www.croli.net/",
+      "pricingApi": null,
+      "mirrors": [],
+      "tags": [
+        "AI Agent",
+        "桌面客户端",
+        "免费积分",
+        "多智能体",
+        "Claude Code",
+        "Codex"
+      ],
+      "highlights": [
+        "一个桌面客户端管起多套智能体 harness：内置 Claude Code、Codex、Grok、DeepSeek 四套 CLI，插件 / MCP / 技能统一挂载，社区里也拿它接 Antigravity 这类新出的 agent",
+        "注册 100 分 + 安装客户端 2500 分，首日到手 2600 分；客户端签到再领 500 分/天（可累积），官方换算 100 积分 = $1 使用额度",
+        "前三天每天额外发 2000 分体验额度，注册当天就能在 Claude Code 里选 Opus 5 / Sonnet 5 跑任务（推广文案写作 Opus 5.5 / Sonnet 5.5，以客户端下拉为准）",
+        "只要在客户端「设置 → 智能体」里启用免费模型就行，不用自己申请 API Key、不用配 Base URL、不用碰环境变量",
+        "基于开源项目 Codeg 二次开发，macOS / Windows / Linux 全平台，抢先体验期免费"
+      ],
+      "setup": {
+        "client": "桌面客户端",
+        "note": "Croli 不是 API 中转站，是桌面客户端：模型、积分都在客户端内调度，不对外发 Base URL / API Key，下面几步就是它的「接入配置」。",
+        "steps": [
+          "点本页邀请链接注册（带 ?code=39HDQGRCUM），先拿官网注册的 100 积分",
+          "下载对应平台的客户端（macOS 13+ / Windows 10+ 64 位 / Ubuntu 22.04+），用同一账号登录，2500 安装积分才会结算",
+          "客户端「设置 → 智能体」里启用免费模型（Claude Opus 5 / Sonnet 5 等），再新建项目跑第一个任务——签到、每日首次对话、邀请奖励都在这一步之后才发",
+          "积分余额与消耗在客户端「积分 / 使用量」页查看，100 积分 = $1 使用额度"
+        ],
+        "dashboardUrl": "https://croli.net/cn/download/"
+      },
+      "modelsNote": "Croli 不公示模型价格表：模型通过内置的 Claude Code / Codex / Grok / DeepSeek 四套 harness 调用，客户端内可切换 Claude Opus 5 / Sonnet 5 等型号，按站内积分扣费，没有可抓取的公开定价接口，实际消耗以客户端「积分 / 使用量」页为准。",
+      "register": {
+        "methods": [
+          "网页注册（Clerk 托管，支持 Google / GitHub）"
+        ],
+        "requirements": [
+          "务必从本页邀请链接进入（带 ?code=39HDQGRCUM），邀请关系只在注册那一刻绑定，事后补不上",
+          "注册完必须下载桌面客户端并用同一账号登录，2500 安装积分才到账，光在网页注册只有 100 分",
+          "邀请奖励要「在 Croli 项目中完成第一个任务」才结算，仅用聊天模式不计入",
+          "登录由 Clerk 托管，第三方账号授权页打不开时换个网络或浏览器再试"
+        ]
+      },
+      "earnMore": [
+        "每日签到 500 分（可累积，客户端内手动点）",
+        "每日首次对话：当天第一次发起对话给积分，数额客户端内显示",
+        "前三天每天 2000 分体验额度，当天没用完清零、不累积",
+        "邀请好友：绑定后你和朋友各得积分，需在项目中完成第一个任务才结算",
+        "导入本地已有对话记录，也有一次性积分"
+      ],
+      "caveats": [
+        "积分不是 API 额度：官方口径 100 积分 = $1 使用额度，只能在 Croli 客户端里花、不可提现；网上「7500 积分 ≈ $213」是按 Opus 标价折算的推广说法，按官方换算约 $75，两种口径别混着算",
+        "前三天每天 2000 分是体验额度、当天清零，不能和签到积分相加成永久余额",
+        "没有公开 Base URL / API Key，想接 Claude Code、Codex CLI 只能用它的客户端；社区里把客户端内模型反代成兼容接口（magpie 之类）属于第三方非官方玩法，接口随时会变，稳定性和合规自负",
+        "抢先体验期免费，官方定价页写明个人版 / 团队版 / 企业版仍在规划，之后可能收费",
+        "积分数额与可用模型官方会调整，一切以客户端实际展示为准"
       ],
       "community": []
     }

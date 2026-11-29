@@ -324,7 +324,7 @@ export function renderReadme({ meta, sites, live, groups = [], history }) {
     total > 0 ? '>' : null,
     total > 0
       ? `> ${scope}全注册一遍，第一天手上大约有 **$${total}** 额度可用${resetting ? '（其中每日重置的额度池次日会回满，但不累积）' : ''}${
-          extra ? `；${extra}，是站内积分、与美元没有公开换算，未计入这个合计` : ''
+          extra ? `；${extra}，是站内积分，不并入这个美元合计（能不能折算、按什么比例折，以各站公示为准）` : ''
         }。`
       : null,
     closedSites.length ? '>' : null,

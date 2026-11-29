@@ -3,10 +3,10 @@
 <p align="center">免费额度 · 白嫖 Claude Code / Codex / Cursor 的中转与公益站精选</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E7%AB%99%E7%82%B9-5%20%E4%B8%AA-blue" alt="收录站点">
-  <img src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF-2%2F5-orange" alt="在线">
+  <img src="https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E7%AB%99%E7%82%B9-6%20%E4%B8%AA-blue" alt="收录站点">
+  <img src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF-3%2F6-orange" alt="在线">
   <img src="https://img.shields.io/badge/%E9%A6%96%E6%97%A5%E5%8F%AF%E5%BE%97-%E6%9C%80%E9%AB%98%20%24175-success" alt="首日可得">
-  <img src="https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E6%9B%B4%E6%96%B0-2026--11--29%2007.20%20UTC-informational" alt="数据更新">
+  <img src="https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E6%9B%B4%E6%96%B0-2026--11--29%2010.18%20UTC-informational" alt="数据更新">
 </p>
 
 <p align="center">
@@ -14,7 +14,8 @@
   <a href="https://tabitoken.com/sign-up?aff=GJVG"><b>TaBiAI 注册</b></a> ·
   <a href="https://gorouter.app/sign-up?aff=eZeS"><b>GoRouter 注册</b></a> ·
   <a href="https://api.justwoker.icu/register?aff=kTKc"><b>JustDoWork 注册</b></a> ·
-  <a href="https://www.workbuddy.cn/events/invite?inviteCode=66mi10xl5z"><b>WorkBuddy 注册</b></a>
+  <a href="https://www.workbuddy.cn/events/invite?inviteCode=66mi10xl5z"><b>WorkBuddy 注册</b></a> ·
+  <a href="https://www.croli.net/?code=39HDQGRCUM"><b>Croli 注册</b></a>
 </p>
 
 <p align="center"><a href="https://ttys0102.github.io/ai-coding-free-sites/compare/">📊 按次 vs 按量折算横评</a> · <a href="https://ttys0102.github.io/ai-coding-free-sites/status/">🩺 可用性历史</a> · <a href="https://ttys0102.github.io/ai-coding-free-sites/changelog/">🗓 变动日志</a> · <a href="https://ttys0102.github.io/ai-coding-free-sites/feed.xml">🔔 Atom 订阅</a></p>
@@ -30,10 +31,11 @@
 | **GoRouter** | 🔴 异常 | **$70** | 注册 $50 + 本页邀请 $20 | 支持签到 | Anthropic + OpenAI | 2 个可查 | [GitHub 注册 →](https://gorouter.app/sign-up?aff=eZeS) |
 | **JustDoWork** | 🔴 异常 | **≈$92** | 注册 $70 + 首签 ≈$22 | ≈$22/天 | Anthropic + OpenAI | 需登录查看 | [GitHub 注册 →](https://api.justwoker.icu/register?aff=kTKc) |
 | **WorkBuddy** | 🟢 在线 | **≈2100 积分** | 注册 2000 积分 + 首签 ≈100 积分 | ≈100 积分/天 | 桌面客户端 | 需登录查看 | [点此注册 →](https://www.workbuddy.cn/events/invite?inviteCode=66mi10xl5z) |
+| **Croli** | 🟢 在线 | **3100 积分** | 注册 2600 积分 + 首签 500 积分 | 500 积分/天 | 桌面客户端 | 需登录查看 | [点此注册 →](https://www.croli.net/?code=39HDQGRCUM) |
 
-> 「首日可得」= 注册基础额度 + 本页邀请链接额度 + 当天能领的签到额度（每日重置额度池的站点按一天的池子算）；模型、价格、在线状态由脚本抓取站点公开接口自动生成，最后更新：`2026-11-29 07:20 UTC`。
+> 「首日可得」= 注册基础额度 + 本页邀请链接额度 + 当天能领的签到额度（每日重置额度池的站点按一天的池子算）；模型、价格、在线状态由脚本抓取站点公开接口自动生成，最后更新：`2026-11-29 10:18 UTC`。
 >
-> 4 个按美元计价、且还收新用户的站全注册一遍，第一天手上大约有 **$457** 额度可用；WorkBuddy 另发 ≈2100 积分，是站内积分、与美元没有公开换算，未计入这个合计。
+> 4 个按美元计价、且还收新用户的站全注册一遍，第一天手上大约有 **$457** 额度可用；WorkBuddy 另发 ≈2100 积分，Croli 另发 3100 积分，是站内积分，不并入这个美元合计（能不能折算、按什么比例折，以各站公示为准）。
 >
 > 🟡 有 3 个站点已超过 48 小时没抓到接口数据，其明细为上一次成功抓取的快照；在线状态按注册页实际可访问性判断。
 
@@ -78,7 +80,7 @@ powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
 
 **实时数据**（自动抓取站点公开接口）
 
-- ⚠ 接口已连续 2129 小时没抓到新数据，下列信息为 `2026-09-01 14:01 UTC` 的快照
+- ⚠ 接口已连续 2132 小时没抓到新数据，下列信息为 `2026-09-01 14:01 UTC` 的快照
 - 站点名称：**Agent Router**
 - 面板版本：`init-20260901-138138e7`
 - 邀请他人可得：**$50**
@@ -216,7 +218,7 @@ curl -s https://agentrouter.org/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- ⚠ 接口已连续 2027 小时没抓到新数据，下列信息为 `2026-09-05 20:18 UTC` 的快照
+- ⚠ 接口已连续 2030 小时没抓到新数据，下列信息为 `2026-09-05 20:18 UTC` 的快照
 - 站点名称：**TaBiAI**
 - 面板版本：`init-20260817-f880a343`
 - 每日签到：✅
@@ -338,7 +340,7 @@ curl -s https://tabitoken.com/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- ⚠ 接口已连续 2027 小时没抓到新数据，下列信息为 `2026-09-05 20:18 UTC` 的快照
+- ⚠ 接口已连续 2030 小时没抓到新数据，下列信息为 `2026-09-05 20:18 UTC` 的快照
 - 站点名称：**GoRouter**
 - 面板版本：`init-20260813-3cd90886`
 - 每日签到：✅
@@ -607,9 +609,71 @@ curl -s https://api.justwoker.icu/v1/chat/completions \
 
 ---
 
+### 🟢 Croli
+
+> 多智能体桌面客户端 · 注册 100 分 + 装客户端 2500 分，签到 500 分/天，Claude Code 里能切 Opus 5 / Sonnet 5
+
+<a href="https://www.croli.net/?code=39HDQGRCUM"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-Croli-brightgreen?style=for-the-badge" alt="注册 Croli"></a>
+
+**为什么值得注册**
+
+- 一个桌面客户端管起多套智能体 harness：内置 Claude Code、Codex、Grok、DeepSeek 四套 CLI，插件 / MCP / 技能统一挂载，社区里也拿它接 Antigravity 这类新出的 agent
+- 注册 100 分 + 安装客户端 2500 分，首日到手 2600 分；客户端签到再领 500 分/天（可累积），官方换算 100 积分 = $1 使用额度
+- 前三天每天额外发 2000 分体验额度，注册当天就能在 Claude Code 里选 Opus 5 / Sonnet 5 跑任务（推广文案写作 Opus 5.5 / Sonnet 5.5，以客户端下拉为准）
+- 只要在客户端「设置 → 智能体」里启用免费模型就行，不用自己申请 API Key、不用配 Base URL、不用碰环境变量
+- 基于开源项目 Codeg 二次开发，macOS / Windows / Linux 全平台，抢先体验期免费
+
+**能拿多少额度**
+
+- 注册即送：**2600 积分**
+- 每日签到：**500 积分/天**（长期续命的关键）
+- 首日合计：**3100 积分**　（注册 2600 积分 + 首签 500 积分）
+
+**实时数据**（自动抓取站点公开接口）
+
+- 接口延迟：1719 ms
+
+> Croli 不公示模型价格表：模型通过内置的 Claude Code / Codex / Grok / DeepSeek 四套 harness 调用，客户端内可切换 Claude Opus 5 / Sonnet 5 等型号，按站内积分扣费，没有可抓取的公开定价接口，实际消耗以客户端「积分 / 使用量」页为准。
+
+**注册要求**
+
+- 务必从本页邀请链接进入（带 ?code=39HDQGRCUM），邀请关系只在注册那一刻绑定，事后补不上
+- 注册完必须下载桌面客户端并用同一账号登录，2500 安装积分才到账，光在网页注册只有 100 分
+- 邀请奖励要「在 Croli 项目中完成第一个任务」才结算，仅用聊天模式不计入
+- 登录由 Clerk 托管，第三方账号授权页打不开时换个网络或浏览器再试
+
+**接入配置**
+
+> Croli 不是 API 中转站，是桌面客户端：模型、积分都在客户端内调度，不对外发 Base URL / API Key，下面几步就是它的「接入配置」。
+
+1. 点本页邀请链接注册（带 ?code=39HDQGRCUM），先拿官网注册的 100 积分
+2. 下载对应平台的客户端（macOS 13+ / Windows 10+ 64 位 / Ubuntu 22.04+），用同一账号登录，2500 安装积分才会结算
+3. 客户端「设置 → 智能体」里启用免费模型（Claude Opus 5 / Sonnet 5 等），再新建项目跑第一个任务——签到、每日首次对话、邀请奖励都在这一步之后才发
+4. 积分余额与消耗在客户端「积分 / 使用量」页查看，100 积分 = $1 使用额度
+
+控制台入口：<https://croli.net/cn/download/>
+
+**如何继续拿额度**
+
+- 每日签到 500 分（可累积，客户端内手动点）
+- 每日首次对话：当天第一次发起对话给积分，数额客户端内显示
+- 前三天每天 2000 分体验额度，当天没用完清零、不累积
+- 邀请好友：绑定后你和朋友各得积分，需在项目中完成第一个任务才结算
+- 导入本地已有对话记录，也有一次性积分
+
+**⚠️ 使用前必读**
+
+- 积分不是 API 额度：官方口径 100 积分 = $1 使用额度，只能在 Croli 客户端里花、不可提现；网上「7500 积分 ≈ $213」是按 Opus 标价折算的推广说法，按官方换算约 $75，两种口径别混着算
+- 前三天每天 2000 分是体验额度、当天清零，不能和签到积分相加成永久余额
+- 没有公开 Base URL / API Key，想接 Claude Code、Codex CLI 只能用它的客户端；社区里把客户端内模型反代成兼容接口（magpie 之类）属于第三方非官方玩法，接口随时会变，稳定性和合规自负
+- 抢先体验期免费，官方定价页写明个人版 / 团队版 / 企业版仍在规划，之后可能收费
+- 积分数额与可用模型官方会调整，一切以客户端实际展示为准
+
+---
+
 ## 🔔 额度变了，这里会通知你
 
-CI 每 6 小时抓一次各站接口，与上一次快照逐字段比对，目前已攒下 344 个样本、覆盖约 99.9 天。额度调整、掉线与恢复、模型上下线、价格变动都会自动记一条：
+CI 每 6 小时抓一次各站接口，与上一次快照逐字段比对，目前已攒下 345 个样本、覆盖约 100.1 天。额度调整、掉线与恢复、模型上下线、价格变动都会自动记一条：
 
 - 点仓库右上角 **Watch → Custom → Releases**：有重要变动时 GitHub 直接发邮件
 - 订阅 [Atom feed](https://ttys0102.github.io/ai-coding-free-sites/feed.xml)：RSS 阅读器 / Feedly / Telegram 机器人都能读
@@ -617,12 +681,12 @@ CI 每 6 小时抓一次各站接口，与上一次快照逐字段比对，目�
 
 最近几条：
 
+- `2026-11-29` 🆕 新收录 Croli：注册送 2600 积分，每日签到 500 积分
 - `2026-11-28` 🔴 JustDoWork 探测不到了：注册页与公开接口都没响应
 - `2026-11-27` 🟢 JustDoWork 恢复在线
 - `2026-11-25` 🔴 JustDoWork 探测不到了：注册页与公开接口都没响应
 - `2026-11-23` 🟢 JustDoWork 恢复在线
 - `2026-11-23` 🔴 JustDoWork 探测不到了：注册页与公开接口都没响应
-- `2026-11-22` 🟢 JustDoWork 恢复在线
 
 完整记录见 [CHANGELOG.md](CHANGELOG.md)。
 
@@ -704,6 +768,6 @@ npm run check     # 校验链接是否还活着
 
 <p align="center"><b>觉得有用点个 ⭐ Star</b>，福利站有变动时这里会自动更新。</p>
 
-<sub>关键词：Claude Code 免费 · Claude Code 中转 · Codex 中转 · Codex 公益站 · AI API 中转站 · 公益站 · 免费 API 额度 · 每日免费额度 · claude-opus-5 API · New API · AgentRouter · TaBiAI · GoRouter · JustDoWork · claude-opus-5 按次计费 · WorkBuddy · WorkBuddy 邀请码 · AI Agent 免费积分</sub>
+<sub>关键词：Claude Code 免费 · Claude Code 中转 · Codex 中转 · Codex 公益站 · AI API 中转站 · 公益站 · 免费 API 额度 · 每日免费额度 · claude-opus-5 API · New API · AgentRouter · TaBiAI · GoRouter · JustDoWork · claude-opus-5 按次计费 · WorkBuddy · WorkBuddy 邀请码 · AI Agent 免费积分 · Croli · Croli 邀请码 · Croli 积分 · 多智能体客户端</sub>
 
 <!-- 本文件由 scripts/build.mjs 自动生成，请修改 data/sites.json 或 scripts/lib/render-readme.mjs -->

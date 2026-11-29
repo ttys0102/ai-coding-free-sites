@@ -205,7 +205,7 @@ export function renderHtml({ meta, sites, live, css, groups = [], history }) {
           )} 的接口自报已关闭新用户注册，卡片上的额度已划掉、也没算进上面的合计——站点本身还在跑，老用户不受影响，重新开放会记进变动日志。</p>`
         : ''
     }
-    ${extra ? `<p class="hint">${esc(extra)}——站内积分与美元没有公开换算关系，未计入上面的美元合计。</p>` : ''}
+    ${extra ? `<p class="hint">${esc(extra)}——站内积分不并入上面的美元合计，能不能折算、按什么比例折以各站公示为准。</p>` : ''}
     <div class="grid">${sites.map((s) => siteCard(s, byId.get(s.id))).join('')}
     </div>
   </section>
