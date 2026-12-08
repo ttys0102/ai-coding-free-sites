@@ -6,6 +6,10 @@ Claude等顶级AI大模型公益站精选的自动变动记录：站点上下线
 
 > 只记录会影响「值不值得注册」的字段。探测被站点 WAF 拦下时不记在线状态变化，避免机房 IP 被拦被误报成掉线。
 
+## 2026-12-08
+
+- 🟢 JustDoWork 恢复在线 <sub>01:56 UTC</sub>
+
 ## 2026-12-05
 
 - 🔴 JustDoWork 探测不到了：注册页与公开接口都没响应 <sub>20:25 UTC</sub>
@@ -282,10 +286,5 @@ Claude等顶级AI大模型公益站精选的自动变动记录：站点上下线
 
 - ➖ TaBiAI 下线模型：claude-opus-4-8、claude-opus-4-8-thinking <sub>16:41 UTC</sub>
 - ➖ GoRouter 下线模型：claude-opus-4-8、claude-opus-4-8-thinking <sub>12:54 UTC</sub>
-
-## 2026-08-30
-
-- 🆕 新收录 GoRouter：注册送 $50，邀请再加 $20 <sub>10:21 UTC</sub>
-- 🆕 新收录 TaBiAI：注册送 $100，邀请再加 $20 <sub>08:56 UTC</sub>
 
 <!-- 本文件由 scripts/history.mjs 自动生成，请勿手改 -->
