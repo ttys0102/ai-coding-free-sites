@@ -6,6 +6,10 @@ Claude等顶级AI大模型公益站精选的自动变动记录：站点上下线
 
 > 只记录会影响「值不值得注册」的字段。探测被站点 WAF 拦下时不记在线状态变化，避免机房 IP 被拦被误报成掉线。
 
+## 2026-12-10
+
+- 🟢 JustDoWork 恢复在线 <sub>14:25 UTC</sub>
+
 ## 2026-12-09
 
 - 🔴 JustDoWork 探测不到了：注册页与公开接口都没响应 <sub>03:45 UTC</sub>
@@ -280,10 +284,5 @@ Claude等顶级AI大模型公益站精选的自动变动记录：站点上下线
 
 - 🆕 新收录 WorkBuddy：注册送 2000 积分，每日签到 100 积分 <sub>14:53 UTC</sub>
 - ➕ TaBiAI 上线模型：claude-opus-4-8、claude-opus-4-8-thinking <sub>04:23 UTC</sub>
-
-## 2026-09-04
-
-- 🏷️ TaBiAI claude-opus-5 价格 $0.8 / 次 → $0.35 / 次 <sub>20:44 UTC</sub>
-- 🏷️ TaBiAI claude-opus-5-thinking 价格 $0.8 / 次 → $0.4 / 次 <sub>20:44 UTC</sub>
 
 <!-- 本文件由 scripts/history.mjs 自动生成，请勿手改 -->
