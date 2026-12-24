@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-24T13:46:37.613Z",
+  "generatedAt": "2026-12-24T22:49:58.501Z",
   "sites": [
     {
       "id": "agentrouter",
-      "checkedAt": "2026-12-24T13:45:59.370Z",
+      "checkedAt": "2026-12-24T22:49:01.311Z",
       "online": true,
       "latencyMs": 261,
       "error": "invalid json",
@@ -147,7 +147,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 1011,
+        "ms": 1109,
         "attempts": 1
       },
       "mirrors": [
@@ -177,10 +177,10 @@
     },
     {
       "id": "tabitoken",
-      "checkedAt": "2026-12-24T13:45:58.807Z",
+      "checkedAt": "2026-12-24T22:49:00.847Z",
       "apiOk": false,
       "pricingOk": false,
-      "latencyMs": 147,
+      "latencyMs": 164,
       "error": "HTTP 404",
       "systemName": "TaBiAI",
       "version": "init-20260817-f880a343",
@@ -272,7 +272,7 @@
       "signup": {
         "status": 403,
         "ok": false,
-        "ms": 307,
+        "ms": 384,
         "attempts": 1
       },
       "mirrors": [],
@@ -294,10 +294,10 @@
     },
     {
       "id": "gorouter",
-      "checkedAt": "2026-12-24T13:46:37.607Z",
+      "checkedAt": "2026-12-24T22:49:39.805Z",
       "apiOk": false,
       "pricingOk": false,
-      "latencyMs": 22,
+      "latencyMs": 18,
       "error": "HTTP 404",
       "systemName": "GoRouter",
       "version": "init-20260813-3cd90886",
@@ -355,7 +355,7 @@
       "signup": {
         "status": 403,
         "ok": false,
-        "ms": 341,
+        "ms": 394,
         "attempts": 1
       },
       "mirrors": [],
@@ -377,10 +377,10 @@
     },
     {
       "id": "justdowork",
-      "checkedAt": "2026-12-24T13:46:13.222Z",
-      "online": true,
-      "latencyMs": 19960,
-      "error": null,
+      "checkedAt": "2026-12-24T22:49:58.495Z",
+      "online": false,
+      "latencyMs": 19529,
+      "error": "HTTP 522",
       "systemName": "JustDoWork",
       "version": "v1.0.0-rc.23",
       "registerOpen": true,
@@ -405,24 +405,33 @@
       "signup": {
         "status": 522,
         "ok": false,
-        "ms": 19694,
-        "attempts": 1
+        "ms": 19272,
+        "attempts": 2
       },
       "mirrors": [],
-      "apiOk": true,
+      "apiOk": false,
       "pricingOk": false,
-      "dataStale": false,
-      "staleFrom": null,
-      "staleFields": [],
+      "dataStale": true,
+      "staleFrom": "2026-12-24T13:46:13.222Z",
+      "staleFields": [
+        "systemName",
+        "version",
+        "registerOpen",
+        "passwordRegister",
+        "checkinEnabled",
+        "loginMethods",
+        "githubMinAccountAgeDays",
+        "quotaPerUnit"
+      ],
       "services": [],
       "probeBlocked": false
     },
     {
       "id": "workbuddy",
-      "checkedAt": "2026-12-24T13:45:54.139Z",
+      "checkedAt": "2026-12-24T22:48:56.932Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 876,
+      "latencyMs": 1622,
       "error": null,
       "systemName": null,
       "version": null,
@@ -446,7 +455,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 1145,
+        "ms": 2624,
         "attempts": 1
       },
       "mirrors": [],
@@ -458,10 +467,10 @@
     },
     {
       "id": "croli",
-      "checkedAt": "2026-12-24T13:45:54.023Z",
+      "checkedAt": "2026-12-24T22:48:56.296Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 759,
+      "latencyMs": 985,
       "error": null,
       "systemName": null,
       "version": null,
@@ -485,7 +494,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 706,
+        "ms": 943,
         "attempts": 1
       },
       "mirrors": [],
