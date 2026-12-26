@@ -6,6 +6,10 @@ Claude等顶级AI大模型公益站精选的自动变动记录：站点上下线
 
 > 只记录会影响「值不值得注册」的字段。探测被站点 WAF 拦下时不记在线状态变化，避免机房 IP 被拦被误报成掉线。
 
+## 2026-12-26
+
+- 🟢 JustDoWork 恢复在线 <sub>05:48 UTC</sub>
+
 ## 2026-12-25
 
 - 🔴 JustDoWork 探测不到了：注册页与公开接口都没响应 <sub>13:39 UTC</sub>
@@ -277,12 +281,5 @@ Claude等顶级AI大模型公益站精选的自动变动记录：站点上下线
 
 - 🟢 GoRouter 恢复在线 <sub>21:19 UTC</sub>
 - 🔴 GoRouter 探测不到了：注册页与公开接口都没响应 <sub>05:16 UTC</sub>
-
-## 2026-09-26
-
-- 🟢 GoRouter 恢复在线 <sub>21:07 UTC</sub>
-- 🔴 GoRouter 探测不到了：注册页与公开接口都没响应 <sub>16:21 UTC</sub>
-- 🟢 GoRouter 恢复在线 <sub>11:21 UTC</sub>
-- 🔴 GoRouter 探测不到了：注册页与公开接口都没响应 <sub>04:54 UTC</sub>
 
 <!-- 本文件由 scripts/history.mjs 自动生成，请勿手改 -->
